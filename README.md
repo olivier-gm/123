@@ -1,3 +1,5 @@
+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
+
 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
 
 En Linux / WSL / macOS:
